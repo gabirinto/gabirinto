@@ -1,16 +1,18 @@
-## Hi there 👋
+# Oi, eu sou a Gabriela 👋
 
-<!--
-**gabirinto/gabirinto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Advogada (OAB/MG) e graduanda em Estatística na UFMG, em Belo Horizonte.
+Interesse em análise de dados, jurimetria, privacidade e muitas outras áreas da estatística.
 
-Here are some ideas to get you started:
+**Ferramentas:** R · Python · pandas · SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Linguagens que mais uso
+
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=gabirinto&layout=donut)
+
+<!--## Projetos
+
+- [Nome do trabalho](https://github.com/SEU_USUARIO/nome-do-repo): uma linha sobre o que ele faz.!-->
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/gabibarreto/)
