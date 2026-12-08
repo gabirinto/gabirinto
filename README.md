@@ -3,11 +3,13 @@
 Advogada (OAB/MG) e graduanda em Estatística na UFMG, em Belo Horizonte.
 Interesse em análise de dados, jurimetria, privacidade e muitas outras áreas da estatística.
 
-**Ferramentas:** R · Python · pandas · SQL
+## Ferramentas
 
-## Linguagens que mais uso
-
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=gabirinto&layout=donut)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 <!--## Projetos
 
